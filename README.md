@@ -1,2 +1,2 @@
 # ticket-manager-app
-A web app to manage tickets
+Web app to manage events tickets
